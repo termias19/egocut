@@ -1,0 +1,15 @@
+{
+  "ingredient": "potato",
+  "target_piece_size_mm": 10.0,
+  "stroke": {
+    "min_amplitude_px_per_1080p": 30,
+    "min_interval_sec": 0.40,
+    "max_interval_sec": 3.00,
+    "expected_angle_deg": { "min": 15, "max": 80 }
+  },
+  "scoring_weights": {
+    "consistency": 0.35,
+    "rhythm":      0.25,
+    "control":     0.40
+  }
+}

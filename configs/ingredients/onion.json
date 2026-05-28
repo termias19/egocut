@@ -1,0 +1,15 @@
+{
+  "ingredient": "onion",
+  "target_piece_size_mm": 6.0,
+  "stroke": {
+    "min_amplitude_px_per_1080p": 25,
+    "min_interval_sec": 0.30,
+    "max_interval_sec": 2.50,
+    "expected_angle_deg": { "min": 15, "max": 80 }
+  },
+  "scoring_weights": {
+    "consistency": 0.40,
+    "rhythm":      0.30,
+    "control":     0.30
+  }
+}

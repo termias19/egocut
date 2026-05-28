@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use EgoCut in academic work, please cite it as below."
+title: "EgoCut: Wrist-Anchored Blade Localization and Dense Reward Scoring from Egocentric Cooking Video"
+authors:
+  - family-names: Assefa
+    given-names: Ermias
+year: 2026
+url: "https://github.com/termias19/egocut"
+type: software
